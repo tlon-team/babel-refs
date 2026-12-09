@@ -787,20 +787,18 @@
         <choose>
           <if variable="event-date" match="any">
             <group>
-              <group>
+              <group delimiter=", ">
                 <text variable="container-title" text-case="title" font-style="normal" prefix="*" suffix="*"/>
-              </group>
-              <group>
-                <date delimiter=" " variable="issued" prefix=", ">
+                <date delimiter=" " variable="issued">
                   <date-part name="day" suffix=" de "/>
                   <date-part name="month" suffix=" "/>
                 </date>
-                <date delimiter=" " variable="event-date" prefix=" (última actualización: " suffix=")">
-                  <date-part name="day" suffix=" de "/>
-                  <date-part name="month" suffix=" de "/>
-                  <date-part name="year"/>
-                </date>
               </group>
+              <date delimiter=" " variable="event-date" prefix=" (última actualización: " suffix=")">
+                <date-part name="day" suffix=" de "/>
+                <date-part name="month" suffix=" de "/>
+                <date-part name="year"/>
+              </date>
             </group>
           </if>
           <else>

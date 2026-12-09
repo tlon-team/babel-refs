@@ -905,21 +905,19 @@
         <choose>
           <if variable="event-date" match="any">
             <group>
-              <group>
+              <group delimiter="，">
                 <text variable="container-title" text-case="title" font-style="normal" prefix="*" suffix="*"/>
-              </group>
-              <group>
-                <date variable="issued" prefix="，">
-                  <date-part name="year" suffix="年"/>
-                  <date-part name="month" form="numeric" suffix="月"/>
-                  <date-part name="day" suffix="日"/>
-                </date>
-                <date variable="event-date" prefix=" (最后更新: " suffix=")">
+                <date variable="issued">
                   <date-part name="year" suffix="年"/>
                   <date-part name="month" form="numeric" suffix="月"/>
                   <date-part name="day" suffix="日"/>
                 </date>
               </group>
+              <date variable="event-date" prefix=" (最后更新: " suffix=")">
+                <date-part name="year" suffix="年"/>
+                <date-part name="month" form="numeric" suffix="月"/>
+                <date-part name="day" suffix="日"/>
+              </date>
             </group>
           </if>
           <else>

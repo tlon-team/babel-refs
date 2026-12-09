@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" and="symbol" delimiter-precedes-et-al="never" delimiter-precedes-last="never" et-al-min="4" et-al-use-first="1" initialize="false" page-range-format="expanded" demote-non-dropping-particle="never" default-locale="en-US">
   <info>
-    <title>Long</title>
-    <title-short>LONG</title-short>
+    <title>Long [en]</title>
+    <title-short>Long [en]</title-short>
     <id>https://www.zotero.org/styles/biblioteca-altruismo-eficaz</id>
     <link href="https://www.zotero.org/styles/biblioteca-altruismo-eficaz" rel="self"/>
     <link href="https://www.zotero.org/styles/apa-6th-edition" rel="template"/>
@@ -20,14 +20,14 @@
   <locale xml:lang="en">
     <terms>
       <term name="editortranslator" form="short">
-        <single>ed. &amp; trad.</single>
-        <multiple>eds. &amp; trads.</multiple>
+        <single>ed. &amp; trans.</single>
+        <multiple>eds. &amp; trans.</multiple>
       </term>
-      <term name="translator" form="verb">traducción de</term>
-      <term name="editor" form="verb">edición de</term>
-      <term name="editortranslator" form="verb">edición y traducción de</term>
+      <term name="translator" form="verb">translated by</term>
+      <term name="editor" form="verb">edited by</term>
+      <term name="editortranslator" form="verb">edited and translated by</term>
       <term name="circa" form="short">ca.</term>
-      <term name="collection-editor" form="short">ed. de la serie</term>
+      <term name="collection-editor" form="short">series ed.</term>
       <term name="et-al"> *et al.*</term>
       <term name="open-quote">“</term>
       <term name="close-quote">”</term>
@@ -922,8 +922,8 @@
           </group>
           <group>
             <date delimiter=" " variable="issued">
-              <date-part name="day" suffix=" de "/>
-              <date-part name="month"/>
+              <date-part name="month" suffix=" "/>
+              <date-part name="day"/>
             </date>
           </group>
         </group>
@@ -938,13 +938,13 @@
               <group delimiter=", ">
                 <text variable="container-title" text-case="title" font-style="normal" prefix="*" suffix="*"/>
                 <date delimiter=" " variable="issued">
-                  <date-part name="day" suffix=" de "/>
                   <date-part name="month" suffix=" "/>
+                  <date-part name="day" suffix=" "/>
                 </date>
               </group>
-              <date delimiter=" " variable="event-date" prefix=" (última actualización: " suffix=")">
-                <date-part name="day" suffix=" de "/>
-                <date-part name="month" suffix=" de "/>
+              <date delimiter=" " variable="event-date" prefix=" (last updated: " suffix=")">
+                <date-part name="month" suffix=" "/>
+                <date-part name="day" suffix=", "/>
                 <date-part name="year"/>
               </date>
             </group>
@@ -956,8 +956,8 @@
               </group>
               <group>
                 <date delimiter=" " variable="issued">
-                  <date-part name="day" suffix=" de "/>
-                  <date-part name="month"/>
+                  <date-part name="month" suffix=" "/>
+                  <date-part name="day"/>
                 </date>
               </group>
             </group>

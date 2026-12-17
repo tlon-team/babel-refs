@@ -50,8 +50,13 @@ Split `$ARGUMENTS` into (a) one target and (b) zero or more two-letter language 
 
 The language codes are **exactly** the translations to create — no more, no fewer. If
 none were given, ask with `AskUserQuestion` (multi-select) which translations to create,
-offering Es / Zh / It / Ru as the first options. An empty answer means "original only",
-which is a valid outcome.
+offering Es / Zh / It / Ru as the first options.
+
+**The database holds only works related to effective altruism that have a translation**
+(published, or one Tlön makes). An original with no translation, or a work not related to
+EA (a cited paper, report or statistic, however close to an EA cause), does not go here:
+it goes to `fluid.bib`, with no names added to the name table. So an empty answer
+("original only") means the work does not belong in the database: say so and stop.
 
 The **original** entry is the work in the language it was first published in — usually
 English. If the link points to a translation (e.g. a Spanish version of an English post),

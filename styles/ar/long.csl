@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" and="text" delimiter-precedes-et-al="never" delimiter-precedes-last="never" et-al-min="4" et-al-use-first="1" initialize="false" page-range-format="expanded" demote-non-dropping-particle="never" default-locale="ar-SA">
+<style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" and="symbol" delimiter-precedes-et-al="never" delimiter-precedes-last="never" et-al-min="4" et-al-use-first="1" initialize="false" page-range-format="expanded" demote-non-dropping-particle="never" default-locale="ar-SA">
   <info>
     <title>Long [ar]</title>
     <title-short>Long [ar]</title-short>
@@ -18,39 +18,777 @@
     <rights license="https://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
   <locale xml:lang="ar">
+    <style-options punctuation-in-quote="true"/>
+    <date form="text">
+      <date-part name="month" suffix=" "/>
+      <date-part name="day" suffix=", "/>
+      <date-part name="year"/>
+    </date>
+    <date form="numeric">
+      <date-part name="month" form="numeric-leading-zeros" suffix="/"/>
+      <date-part name="day" form="numeric-leading-zeros" suffix="/"/>
+      <date-part name="year"/>
+    </date>
     <terms>
-      <term name="and">و</term>
-      <term name="retrieved">تم الاسترجاع</term>
-      <term name="from">من</term>
-      <term name="in">في</term>
+    <term name="accessed">accessed</term>
+    <term name="advance-online-publication">advance online publication</term>
+    <term name="album">album</term>
+    <term name="and">and</term>
+    <term name="and others">and others</term>
+    <term name="anonymous">anonymous</term>
+    <term name="at">at</term>
+    <term name="audio-recording">audio recording</term>
+    <term name="available at">available at</term>
+    <term name="by">by</term>
+    <term name="circa">circa</term>
+    <term name="cited">cited</term>
+    <term name="film">film</term>
+    <term name="forthcoming">forthcoming</term>
+    <term name="from">from</term>
+    <term name="henceforth">henceforth</term>
+    <term name="ibid">ibid.</term>
+    <term name="in">in</term>
+    <term name="in press">in press</term>
+    <term name="internet">internet</term>
+    <term name="letter">letter</term>
+    <term name="loc-cit">loc. cit.</term>
+    <term name="no date">no date</term>
+    <term name="no-place">no place</term>
+    <term name="no-publisher">no publisher</term>
+    <term name="on">on</term>
+    <term name="online">online</term>
+    <term name="op-cit">op. cit.</term>
+    <term name="original-work-published">original work published</term>
+    <term name="personal-communication">personal communication</term>
+    <term name="podcast">podcast</term>
+    <term name="podcast-episode">podcast episode</term>
+    <term name="preprint">preprint</term>
+    <term name="presented at">presented at the</term>
+    <term name="radio-broadcast">radio broadcast</term>
+    <term name="radio-series">radio series</term>
+    <term name="radio-series-episode">radio series episode</term>
+    <term name="reference">
+      <single>reference</single>
+      <multiple>references</multiple>
+    </term>
+    <term name="retrieved">retrieved</term>
+    <term name="review-of">review of</term>
+    <term name="scale">scale</term>
+    <term name="special-issue">special issue</term>
+    <term name="special-section">special section</term>
+    <term name="television-broadcast">television broadcast</term>
+    <term name="television-series">television series</term>
+    <term name="television-series-episode">television series episode</term>
+    <term name="video">video</term>
+    <term name="working-paper">working paper</term>
+    <term name="advance-online-publication" form="short">adv. online pub.</term>
+    <term name="anonymous" form="short">anon.</term>
+    <term name="audio-recording" form="short">au. rec.</term>
+    <term name="available at" form="short">avail. at</term>
+    <term name="cited" form="short">cit.</term>
+    <term name="film" form="short">flm.</term>
+    <term name="from" form="short">fr.</term>
+    <term name="letter" form="short">let.</term>
+    <term name="no date" form="short">n.d.</term>
+    <term name="no-place" form="short">n.p.</term>
+    <term name="no-publisher" form="short">n.p.</term>
+    <term name="original-work-published" form="short">orig. pub.</term>
+    <term name="personal-communication" form="short">pers. comm.</term>
+    <term name="podcast-episode" form="short">podcast ep.</term>
+    <term name="radio-broadcast" form="short">radio bdcst.</term>
+    <term name="radio-series" form="short">radio ser.</term>
+    <term name="radio-series-episode" form="short">radio ser. ep.</term>
+    <term name="reference" form="short">
+      <single>ref.</single>
+      <multiple>refs.</multiple>
+    </term>
+    <term name="retrieved" form="short">rtvd.</term>
+    <term name="review-of" form="short">rev. of</term>
+    <term name="scale" form="short">sc.</term>
+    <term name="special-issue" form="short">spec. iss.</term>
+    <term name="special-section" form="short">spec. sec.</term>
+    <term name="television-broadcast" form="short">TV bdcst.</term>
+    <term name="television-series" form="short">TV ser.</term>
+    <term name="television-series-episode" form="short">TV ser. ep.</term>
+    <term name="video" form="short">vid.</term>
+    <term name="working-paper" form="short">wkg. paper</term>
+    <term name="and" form="symbol">&amp;</term>
+    <term name="at" form="symbol">@</term>
+    <term name="article">preprint</term>
+    <term name="article-journal">journal article</term>
+    <term name="article-magazine">magazine article</term>
+    <term name="article-newspaper">newspaper article</term>
+    <term name="bill">bill</term>
+    <term name="broadcast">broadcast</term>
+    <term name="classic">classical work</term>
+    <term name="collection">archival collection</term>
+    <term name="dataset">dataset</term>
+    <term name="document">document</term>
+    <term name="entry">entry</term>
+    <term name="entry-dictionary">dictionary entry</term>
+    <term name="entry-encyclopedia">encyclopedia entry</term>
+    <term name="event">event</term>
+    <term name="graphic">graphic</term>
+    <term name="hearing">hearing</term>
+    <term name="interview">interview</term>
+    <term name="legal_case">legal case</term>
+    <term name="legislation">legislation</term>
+    <term name="manuscript">manuscript</term>
+    <term name="map">map</term>
+    <term name="motion_picture">video recording</term>
+    <term name="musical_score">musical score</term>
+    <term name="pamphlet">pamphlet</term>
+    <term name="paper-conference">conference paper</term>
+    <term name="patent">patent</term>
+    <term name="performance">performance</term>
+    <term name="periodical">periodical</term>
+    <term name="personal_communication">personal communication</term>
+    <term name="post">post</term>
+    <term name="post-weblog">blog post</term>
+    <term name="regulation">regulation</term>
+    <term name="report">report</term>
+    <term name="review">review</term>
+    <term name="review-book">book review</term>
+    <term name="software">software</term>
+    <term name="song">audio recording</term>
+    <term name="speech">presentation</term>
+    <term name="standard">standard</term>
+    <term name="thesis">thesis</term>
+    <term name="treaty">treaty</term>
+    <term name="webpage">webpage</term>
+    <term name="article-journal" form="short">jour. art.</term>
+    <term name="article-magazine" form="short">mag. art.</term>
+    <term name="article-newspaper" form="short">newspaper art.</term>
+    <term name="broadcast" form="short">bdcst.</term>
+    <term name="classic" form="short">class. wk.</term>
+    <term name="collection" form="short">arch. coll.</term>
+    <term name="document" form="short">doc.</term>
+    <term name="entry-dictionary" form="short">dict. entry</term>
+    <term name="entry-encyclopedia" form="short">ency. entry</term>
+    <term name="graphic" form="short">gr.</term>
+    <term name="interview" form="short">int.</term>
+    <term name="legal_case" form="short">leg. case</term>
+    <term name="legislation" form="short">legis.</term>
+    <term name="manuscript" form="short">
+      <single>MS</single>
+      <multiple>MSS</multiple>
+    </term>
+    <term name="motion_picture" form="short">vid. rec.</term>
+    <term name="musical_score" form="short">mus. score</term>
+    <term name="pamphlet" form="short">pam.</term>
+    <term name="paper-conference" form="short">conf. paper</term>
+    <term name="patent" form="short">pat.</term>
+    <term name="performance" form="short">prfm.</term>
+    <term name="personal_communication" form="short">pers. comm.</term>
+    <term name="regulation" form="short">reg.</term>
+    <term name="report" form="short">rep.</term>
+    <term name="review" form="short">rev.</term>
+    <term name="review-book" form="short">bk. rev.</term>
+    <term name="software" form="short">sftw.</term>
+    <term name="song" form="short">au. rec.</term>
+    <term name="standard" form="short">std.</term>
+    <term name="thesis" form="short">thes.</term>
+    <term name="webpage" form="short">webpg.</term>
+    <term name="hearing" form="verb">testimony of</term>
+    <term name="review" form="verb">review of</term>
+    <term name="review-book" form="verb">review of the book</term>
+    <term name="hearing" form="verb-short">test. of</term>
+    <term name="review" form="verb-short">rev. of</term>
+    <term name="review-book" form="verb-short">rev. of the bk.</term>
+    <term name="ad"> AD</term>
+    <term name="bc"> BC</term>
+    <term name="bce"> BCE</term>
+    <term name="ce"> CE</term>
+    <term name="colon">:</term>
+    <term name="comma">,</term>
+    <term name="semicolon">;</term>
+    <term name="ordinal">th</term>
+    <term name="ordinal-01">st</term>
+    <term name="ordinal-02">nd</term>
+    <term name="ordinal-03">rd</term>
+    <term name="ordinal-11">th</term>
+    <term name="ordinal-12">th</term>
+    <term name="ordinal-13">th</term>
+    <term name="long-ordinal-01">first</term>
+    <term name="long-ordinal-02">second</term>
+    <term name="long-ordinal-03">third</term>
+    <term name="long-ordinal-04">fourth</term>
+    <term name="long-ordinal-05">fifth</term>
+    <term name="long-ordinal-06">sixth</term>
+    <term name="long-ordinal-07">seventh</term>
+    <term name="long-ordinal-08">eighth</term>
+    <term name="long-ordinal-09">ninth</term>
+    <term name="long-ordinal-10">tenth</term>
+    <term name="act">
+      <single>act</single>
+      <multiple>acts</multiple>
+    </term>
+    <term name="appendix">
+      <single>appendix</single>
+      <multiple>appendices</multiple>
+    </term>
+    <term name="article-locator">
+      <single>article</single>
+      <multiple>articles</multiple>
+    </term>
+    <term name="book">
+      <single>book</single>
+      <multiple>books</multiple>
+    </term>
+    <term name="canon">
+      <single>canon</single>
+      <multiple>canons</multiple>
+    </term>
+    <term name="chapter">
+      <single>chapter</single>
+      <multiple>chapters</multiple>
+    </term>
+    <term name="column">
+      <single>column</single>
+      <multiple>columns</multiple>
+    </term>
+    <term name="elocation">
+      <single>location</single>
+      <multiple>locations</multiple>
+    </term>
+    <term name="equation">
+      <single>equation</single>
+      <multiple>equations</multiple>
+    </term>
+    <term name="figure">
+      <single>figure</single>
+      <multiple>figures</multiple>
+    </term>
+    <term name="folio">
+      <single>folio</single>
+      <multiple>folios</multiple>
+    </term>
+    <term name="issue">
+      <single>issue</single>
+      <multiple>issues</multiple>
+    </term>
+    <term name="line">
+      <single>line</single>
+      <multiple>lines</multiple>
+    </term>
+    <term name="note">
+      <single>note</single>
+      <multiple>notes</multiple>
+    </term>
+    <term name="opus">
+      <single>opus</single>
+      <multiple>opera</multiple>
+    </term>
+    <term name="page">
+      <single>page</single>
+      <multiple>pages</multiple>
+    </term>
+    <term name="paragraph">
+      <single>paragraph</single>
+      <multiple>paragraphs</multiple>
+    </term>
+    <term name="part">
+      <single>part</single>
+      <multiple>parts</multiple>
+    </term>
+    <term name="rule">
+      <single>rule</single>
+      <multiple>rules</multiple>
+    </term>
+    <term name="scene">
+      <single>scene</single>
+      <multiple>scenes</multiple>
+    </term>
+    <term name="section">
+      <single>section</single>
+      <multiple>sections</multiple>
+    </term>
+    <term name="sub-verbo">
+      <single>sub verbo</single>
+      <multiple>sub verbis</multiple>
+    </term>
+    <term name="supplement">
+      <single>supplement</single>
+      <multiple>supplements</multiple>
+    </term>
+    <term name="table">
+      <single>table</single>
+      <multiple>tables</multiple>
+    </term>
+    <term name="timestamp"/>
+    <term name="title-locator">
+      <single>title</single>
+      <multiple>titles</multiple>
+    </term>
+    <term name="verse">
+      <single>verse</single>
+      <multiple>verses</multiple>
+    </term>
+    <term name="volume">
+      <single>volume</single>
+      <multiple>volumes</multiple>
+    </term>
+    <term name="appendix" form="short">
+      <single>app.</single>
+      <multiple>apps.</multiple>
+    </term>
+    <term name="article-locator" form="short">
+      <single>art.</single>
+      <multiple>arts.</multiple>
+    </term>
+    <term name="book" form="short">
+      <single>bk.</single>
+      <multiple>bks.</multiple>
+    </term>
+    <term name="canon" form="short">
+      <!-- Oxford Dictionary for Writers and Editors -->
+      <single>can.</single>
+      <multiple>cann.</multiple>
+    </term>
+    <term name="chapter" form="short">
+      <single>chap.</single>
+      <multiple>chaps.</multiple>
+    </term>
+    <term name="column" form="short">
+      <single>col.</single>
+      <multiple>cols.</multiple>
+    </term>
+    <term name="elocation" form="short">
+      <single>loc.</single>
+      <multiple>locs.</multiple>
+    </term>
+    <term name="equation" form="short">
+      <single>eq.</single>
+      <multiple>eqq.</multiple>
+    </term>
+    <term name="figure" form="short">
+      <single>fig.</single>
+      <multiple>figs.</multiple>
+    </term>
+    <term name="folio" form="short">
+      <single>fol.</single>
+      <multiple>fols.</multiple>
+    </term>
+    <term name="issue" form="short">
+      <single>no.</single>
+      <multiple>nos.</multiple>
+    </term>
+    <term name="line" form="short">
+      <single>l.</single>
+      <multiple>ll.</multiple>
+    </term>
+    <term name="note" form="short">
+      <single>n.</single>
+      <multiple>nn.</multiple>
+    </term>
+    <term name="opus" form="short">
+      <single>op.</single>
+      <multiple>opp.</multiple>
+    </term>
+    <term name="page" form="short">
+      <single>p.</single>
+      <multiple>pp.</multiple>
+    </term>
+    <term name="paragraph" form="short">
+      <single>para.</single>
+      <multiple>paras.</multiple>
+    </term>
+    <term name="part" form="short">
+      <single>pt.</single>
+      <multiple>pts.</multiple>
+    </term>
+    <term name="rule" form="short">
+      <!-- legal abbreviations in the Oxford Guide to Style, sec. 13.2.1 -->
+      <single>r.</single>
+      <multiple>rr.</multiple>
+    </term>
+    <term name="scene" form="short">
+      <single>sc.</single>
+      <multiple>scs.</multiple>
+    </term>
+    <term name="section" form="short">
+      <single>sec.</single>
+      <multiple>secs.</multiple>
+    </term>
+    <term name="sub-verbo" form="short">
+      <single>s.v.</single>
+      <multiple>s.vv.</multiple>
+    </term>
+    <term name="supplement" form="short">
+      <single>supp.</single>
+      <multiple>supps.</multiple>
+    </term>
+    <term name="table" form="short">
+      <!-- Oxford Dictionary of Abbreviations -->
+      <single>tbl.</single>
+      <multiple>tbls.</multiple>
+    </term>
+    <term name="title-locator" form="short">
+      <!-- Oxford Dictionary for Writers and Editors -->
+      <single>tit.</single>
+      <multiple>titt.</multiple>
+    </term>
+    <term name="verse" form="short">
+      <single>v.</single>
+      <multiple>vv.</multiple>
+    </term>
+    <term name="volume" form="short">
+      <single>vol.</single>
+      <multiple>vols.</multiple>
+    </term>
+    <term name="chapter" form="symbol">
+      <!-- caput/capita, esp. in legal works; cf. CMOS 14.196 -->
+      <single>c.</single>
+      <multiple>cc.</multiple>
+    </term>
+    <term name="paragraph" form="symbol">
+      <single>¶</single>
+      <multiple>¶¶</multiple>
+    </term>
+    <term name="section" form="symbol">
+      <single>§</single>
+      <multiple>§§</multiple>
+    </term>
+    <term name="chapter-number">
+      <single>chapter</single>
+      <multiple>chapters</multiple>
+    </term>
+    <term name="citation-number">
+      <single>citation</single>
+      <multiple>citations</multiple>
+    </term>
+    <term name="collection-number">
+      <single>number</single>
+      <multiple>numbers</multiple>
+    </term>
+    <term name="edition">
+      <single>edition</single>
+      <multiple>editions</multiple>
+    </term>
+    <term name="first-reference-note-number">
+      <single>note</single>
+      <multiple>notes</multiple>
+    </term>
+    <term name="number">
+      <single>number</single>
+      <multiple>numbers</multiple>
+    </term>
+    <term name="number-of-pages">
+      <single>page</single>
+      <multiple>pages</multiple>
+    </term>
+    <term name="number-of-volumes">
+      <single>volume</single>
+      <multiple>volumes</multiple>
+    </term>
+    <term name="page-first">
+      <single>page</single>
+      <multiple>pages</multiple>
+    </term>
+    <term name="printing">
+      <single>printing</single>
+      <multiple>printings</multiple>
+    </term>
+    <term name="version">
+      <single>version</single>
+      <multiple>versions</multiple>
+    </term>
+    <term name="chapter-number" form="short">
+      <single>chap.</single>
+      <multiple>chaps.</multiple>
+    </term>
+    <term name="citation-number" form="short">
+      <single>cit.</single>
+      <multiple>cits.</multiple>
+    </term>
+    <term name="collection-number" form="short">
+      <single>no.</single>
+      <multiple>nos.</multiple>
+    </term>
+    <term name="edition" form="short">
+      <single>ed.</single>
+      <multiple>eds.</multiple>
+    </term>
+    <term name="first-reference-note-number" form="short">
+      <single>n.</single>
+      <multiple>nn.</multiple>
+    </term>
+    <term name="number" form="short">
+      <single>no.</single>
+      <multiple>nos.</multiple>
+    </term>
+    <term name="number-of-pages" form="short">
+      <single>p.</single>
+      <multiple>pp.</multiple>
+    </term>
+    <term name="number-of-volumes" form="short">
+      <single>vol.</single>
+      <multiple>vols.</multiple>
+    </term>
+    <term name="page-first" form="short">
+      <single>p.</single>
+      <multiple>pp.</multiple>
+    </term>
+    <term name="printing" form="short">
+      <!-- Oxford Dictionary for Writers and Editors -->
+      <single>ptg.</single>
+      <multiple>ptgs.</multiple>
+    </term>
+    <term name="version" form="short">v.</term>
+    <term name="author"/>
+    <term name="chair">
+      <single>chair</single>
+      <multiple>chairs</multiple>
+    </term>
+    <term name="collection-editor">
+      <single>editor</single>
+      <multiple>editors</multiple>
+    </term>
+    <term name="compiler">
+      <single>compiler</single>
+      <multiple>compilers</multiple>
+    </term>
+    <term name="composer"/>
+    <term name="container-author"/>
+    <term name="contributor">
+      <single>contributor</single>
+      <multiple>contributors</multiple>
+    </term>
+    <term name="curator">
+      <single>curator</single>
+      <multiple>curators</multiple>
+    </term>
+    <term name="director">
+      <single>director</single>
+      <multiple>directors</multiple>
+    </term>
+    <term name="editor">
+      <single>editor</single>
+      <multiple>editors</multiple>
+    </term>
+    <term name="editor-translator">
+      <single>editor &amp; translator</single>
+      <multiple>editors &amp; translators</multiple>
+    </term>
+    <term name="editortranslator">
+      <single>editor &amp; translator</single>
+      <multiple>editors &amp; translators</multiple>
+    </term>
+    <term name="editorial-director">
+      <single>editor</single>
+      <multiple>editors</multiple>
+    </term>
+    <term name="executive-producer">
+      <single>executive producer</single>
+      <multiple>executive producers</multiple>
+    </term>
+    <term name="guest">
+      <single>guest</single>
+      <multiple>guests</multiple>
+    </term>
+    <term name="host">
+      <single>host</single>
+      <multiple>hosts</multiple>
+    </term>
+    <term name="illustrator">
+      <single>illustrator</single>
+      <multiple>illustrators</multiple>
+    </term>
+    <term name="interviewer"/>
+    <term name="narrator">
+      <single>narrator</single>
+      <multiple>narrators</multiple>
+    </term>
+    <term name="organizer">
+      <single>organizer</single>
+      <multiple>organizers</multiple>
+    </term>
+    <term name="original-author"/>
+    <term name="performer">
+      <single>performer</single>
+      <multiple>performers</multiple>
+    </term>
+    <term name="producer">
+      <single>producer</single>
+      <multiple>producers</multiple>
+    </term>
+    <term name="recipient"/>
+    <term name="reviewed-author"/>
+    <term name="script-writer">
+      <single>writer</single>
+      <multiple>writers</multiple>
+    </term>
+    <term name="series-creator">
+      <single>series creator</single>
+      <multiple>series creators</multiple>
+    </term>
+    <term name="translator">
+      <single>translator</single>
+      <multiple>translators</multiple>
+    </term>
+    <term name="compiler" form="short">
+      <single>comp.</single>
+      <multiple>comps.</multiple>
+    </term>
+    <term name="contributor" form="short">
+      <!-- Oxford Dictionary of Abbreviations -->
+      <single>contrib.</single>
+      <multiple>contribs.</multiple>
+    </term>
+    <term name="curator" form="short">
+      <!-- Oxford Art Online <https://www.oxfordartonline.com/page/1661> -->
+      <single>cur.</single>
+      <multiple>curs.</multiple>
+    </term>
+    <term name="director" form="short">
+      <single>dir.</single>
+      <multiple>dirs.</multiple>
+    </term>
+    <term name="editor" form="short">
+      <single>ed.</single>
+      <multiple>eds.</multiple>
+    </term>
+    <term name="editor-translator" form="short">
+      <single>ed. &amp; trans.</single>
+      <multiple>eds. &amp; trans.</multiple>
+    </term>
+    <term name="editorial-director" form="short">
+      <single>ed.</single>
+      <multiple>eds.</multiple>
+    </term>
+    <term name="executive-producer" form="short">
+      <!-- Oxford Dictionary of Abbreviations -->
+      <single>exec. prod.</single>
+      <multiple>exec. prods.</multiple>
+    </term>
+    <term name="illustrator" form="short">
+      <single>ill.</single>
+      <multiple>ills.</multiple>
+    </term>
+    <term name="narrator" form="short">
+      <!-- Oxford Dictionary of Abbreviations -->
+      <single>narr.</single>
+      <multiple>narrs.</multiple>
+    </term>
+    <term name="organizer" form="short">
+      <!-- possibly misleading: Oxford Dictionary of Abbreviations only defines this as organization or organized -->
+      <single>org.</single>
+      <multiple>orgs.</multiple>
+    </term>
+    <term name="performer" form="short">
+      <!-- Oxford Dictionary of Abbreviations -->
+      <single>perf.</single>
+      <multiple>perfs.</multiple>
+    </term>
+    <term name="producer" form="short">
+      <!-- Oxford Dictionary of Abbreviations -->
+      <single>prod.</single>
+      <multiple>prods.</multiple>
+    </term>
+    <term name="script-writer" form="short">
+      <!-- Oxford Dictionary of Abbreviations -->
+      <single>wrtr.</single>
+      <multiple>wrtrs.</multiple>
+    </term>
+    <term name="series-creator" form="short">
+      <single>ser. creator</single>
+      <multiple>ser. creators</multiple>
+    </term>
+    <term name="translator" form="short">trans.</term>
+    <term name="chair" form="verb">chaired by</term>
+    <term name="collection-editor" form="verb">edited by</term>
+    <term name="compiler" form="verb">compiled by</term>
+    <term name="composer" form="verb">composed by</term>
+    <term name="container-author" form="verb">by</term>
+    <term name="contributor" form="verb">with</term>
+    <term name="curator" form="verb">curated by</term>
+    <term name="director" form="verb">directed by</term>
+    <term name="editor-translator" form="verb">edited &amp; translated by</term>
+    <term name="editorial-director" form="verb">edited by</term>
+    <term name="executive-producer" form="verb">executive produced by</term>
+    <term form="verb" name="guest">
+      <single>with guest</single>
+      <multiple>with guests</multiple>
+    </term>
+    <term name="host" form="verb">hosted by</term>
+    <term name="illustrator" form="verb">illustrated by</term>
+    <term name="interviewer" form="verb">interview by</term>
+    <term name="narrator" form="verb">narrated by</term>
+    <term name="organizer" form="verb">organized by</term>
+    <term name="original-author" form="verb">by</term>
+    <term name="performer" form="verb">performed by</term>
+    <term name="producer" form="verb">produced by</term>
+    <term name="recipient" form="verb">to</term>
+    <term name="reviewed-author" form="verb">by</term>
+    <term name="script-writer" form="verb">written by</term>
+    <term name="series-creator" form="verb">created by</term>
+    <term name="collection-editor" form="verb-short">ed. by</term>
+    <term name="compiler" form="verb-short">comp. by</term>
+    <term name="composer" form="verb-short">comp. by</term>
+    <term name="curator" form="verb-short">cur. by</term>
+    <term name="director" form="verb-short">dir. by</term>
+    <term name="editor" form="verb-short">ed. by</term>
+    <term name="editor-translator" form="verb-short">ed. &amp; trans. by</term>
+    <term name="editortranslator" form="verb-short">ed. &amp; trans. by</term>
+    <term name="editorial-director" form="verb-short">ed. by</term>
+    <term name="executive-producer" form="verb-short">exec. prod. by</term>
+    <term name="illustrator" form="verb-short">ill. by</term>
+    <term name="narrator" form="verb-short">narr. by</term>
+    <term name="organizer" form="verb-short">org. by</term>
+    <term name="performer" form="verb-short">perf. by</term>
+    <term name="producer" form="verb-short">prod. by</term>
+    <term name="script-writer" form="verb-short">writ. by</term>
+    <term name="translator" form="verb-short">trans. by</term>
+    <term name="month-01">January</term>
+    <term name="month-02">February</term>
+    <term name="month-03">March</term>
+    <term name="month-04">April</term>
+    <term name="month-05">May</term>
+    <term name="month-06">June</term>
+    <term name="month-07">July</term>
+    <term name="month-08">August</term>
+    <term name="month-09">September</term>
+    <term name="month-10">October</term>
+    <term name="month-11">November</term>
+    <term name="month-12">December</term>
+    <term name="month-01" form="short">Jan.</term>
+    <term name="month-02" form="short">Feb.</term>
+    <term name="month-03" form="short">Mar.</term>
+    <term name="month-04" form="short">Apr.</term>
+    <term name="month-05" form="short">May</term>
+    <term name="month-06" form="short">June</term>
+    <term name="month-07" form="short">July</term>
+    <term name="month-08" form="short">Aug.</term>
+    <term name="month-09" form="short">Sept.</term>
+    <term name="month-10" form="short">Oct.</term>
+    <term name="month-11" form="short">Nov.</term>
+    <term name="month-12" form="short">Dec.</term>
+    <term name="season-01">Spring</term>
+    <term name="season-02">Summer</term>
+    <term name="season-03">Autumn</term>
+    <term name="season-04">Winter</term>
       <term name="editortranslator" form="short">
-        <single>محرر ومترجم</single>
-        <multiple>محررون ومترجمون</multiple>
+        <single>ed. &amp; trans.</single>
+        <multiple>eds. &amp; trans.</multiple>
       </term>
-      <term name="translator" form="verb">ترجمة</term>
-      <term name="editor" form="verb">تحرير</term>
-      <term name="editortranslator" form="verb">تحرير وترجمة</term>
-      <term name="circa" form="short">ح.</term>
-      <term name="collection-editor" form="short">محرر السلسلة</term>
-      <term name="et-al">وآخرون.</term>
-      <term name="open-quote">«</term>
-      <term name="close-quote">»</term>
-      <term name="open-inner-quote">‹</term>
-      <term name="close-inner-quote">›</term>
+      <term name="translator" form="verb">translated by</term>
+      <term name="editor" form="verb">edited by</term>
+      <term name="editortranslator" form="verb">edited and translated by</term>
+      <term name="circa" form="short">ca.</term>
+      <term name="collection-editor" form="short">series ed.</term>
+      <term name="et-al"> *et al.*</term>
+      <term name="open-quote">“</term>
+      <term name="close-quote">”</term>
+      <term name="open-inner-quote">‘</term>
+      <term name="close-inner-quote">’</term>
       <term name="page-range-delimiter">–</term>
-      <term name="no date" form="short">د.ت.</term>
-      <term name="volume" form="short">مج</term>
-      <term name="edition" form="short">ط.</term>
-      <term name="version">نسخة</term>
-      <term name="letter">رسالة</term>
-      <term name="personal-communication">اتصال شخصي</term>
     </terms>
   </locale>
   <macro name="container-contributors-booklike">
     <choose>
       <if variable="container-title">
         <names variable="editor" delimiter=", &amp; ">
-          <name and="text" initialize-with=". " delimiter=", "/>
+          <name and="symbol" initialize-with=". " delimiter=", "/>
           <label form="short" text-case="lowercase" prefix=" (" suffix="),"/>
           <substitute>
             <names variable="editorial-director"/>
@@ -73,7 +811,7 @@
       <choose>
         <if variable="title">
           <names variable="interviewer">
-            <name and="text" initialize-with=". " delimiter=", "/>
+            <name and="symbol" initialize-with=". " delimiter=", "/>
             <label form="short" prefix=", " text-case="title"/>
           </names>
         </if>
@@ -83,11 +821,11 @@
           <group delimiter=", " suffix=",">
             <names variable="container-author">
               <label form="verb" text-case="title" suffix=" "/>
-              <name and="text" initialize-with=". " delimiter=", "/>
+              <name and="symbol" initialize-with=". " delimiter=", "/>
             </names>
             <names variable="editor" delimiter=", ">
               <label form="verb" text-case="lowercase" suffix=" "/>
-              <name and="text" initialize-with=". " delimiter=", "/>
+              <name and="symbol" initialize-with=". " delimiter=", "/>
             </names>
           </group>
         </if>
@@ -112,14 +850,14 @@
             </choose>
             <names variable="recipient" delimiter=", ">
               <label form="verb" suffix=" "/>
-              <name and="text" delimiter=", "/>
+              <name and="symbol" delimiter=", "/>
             </names>
           </group>
           <text variable="medium" text-case="capitalize-first"/>
           <choose>
             <if variable="container-title" match="none">
               <names variable="editor translator" delimiter=", ">
-                <name and="text" initialize-with=". " delimiter=", "/>
+                <name and="symbol" initialize-with=". " delimiter=", "/>
                 <label form="short" prefix=", " text-case="title"/>
               </names>
             </if>
@@ -131,7 +869,7 @@
           <choose>
             <if variable="title">
               <names variable="interviewer" delimiter=", ">
-                <name and="text" initialize-with=". " delimiter=", "/>
+                <name and="symbol" initialize-with=". " delimiter=", "/>
                 <label form="short" prefix=", " text-case="title"/>
               </names>
             </if>
@@ -143,7 +881,7 @@
           <choose>
             <if variable="title">
               <names variable="interviewer">
-                <name and="text" initialize-with=". " delimiter=", "/>
+                <name and="symbol" initialize-with=". " delimiter=", "/>
                 <label form="short" prefix=", " text-case="title"/>
               </names>
             </if>
@@ -154,13 +892,13 @@
   </macro>
   <macro name="author">
     <names variable="author" delimiter=", ">
-      <name and="text" delimiter-precedes-et-al="never" delimiter-precedes-last="never" et-al-min="4" et-al-use-first="1" initialize="false" initialize-with=". "/>
-      <et-al/>
+      <name and="symbol" delimiter-precedes-et-al="never" delimiter-precedes-last="never" et-al-min="4" et-al-use-first="1" initialize="false" initialize-with=". "/>
+      <et-al font-style="italic"/>
       <substitute>
         <names variable="illustrator"/>
         <names variable="composer"/>
         <names variable="director">
-          <name name-as-sort-order="all" and="text" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always"/>
+          <name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always"/>
           <label form="long" prefix=" (" suffix=")" text-case="title"/>
         </names>
         <choose>
@@ -174,21 +912,21 @@
               </else>
             </choose>
             <names variable="translator">
-              <name and="text" delimiter-precedes-last="always" initialize-with=". " name-as-sort-order="all"/>
+              <name and="symbol" delimiter-precedes-last="always" initialize-with=". " name-as-sort-order="all"/>
               <label form="short" prefix=" (" suffix=")" text-case="title"/>
             </names>
           </if>
         </choose>
         <names variable="editor" delimiter=", ">
-          <name and="text" delimiter-precedes-et-al="never" delimiter-precedes-last="never" et-al-min="4" et-al-use-first="1" initialize-with=". "/>
+          <name and="symbol" delimiter-precedes-et-al="never" delimiter-precedes-last="never" et-al-min="4" et-al-use-first="1" initialize-with=". "/>
           <label form="short" text-case="lowercase" prefix=" (" suffix=")"/>
         </names>
         <names variable="editorial-director">
-          <name name-as-sort-order="all" and="text" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always"/>
+          <name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always"/>
           <label form="short" prefix=" (" suffix=")" text-case="title"/>
         </names>
         <names variable="collection-editor">
-          <name name-as-sort-order="all" and="text" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always"/>
+          <name name-as-sort-order="all" and="symbol" sort-separator=", " initialize-with=". " delimiter=", " delimiter-precedes-last="always"/>
           <label form="short" prefix=" (" suffix=")" text-case="title"/>
         </names>
         <choose>
@@ -211,17 +949,17 @@
           <if variable="archive DOI ISBN publisher URL" match="none">
             <group delimiter=", ">
               <names variable="author">
-                <name and="text" delimiter=", " initialize-with=". "/>
+                <name and="symbol" delimiter=", " initialize-with=". "/>
                 <substitute>
                   <text variable="title" form="short" quotes="true"/>
                 </substitute>
               </names>
-              <text term="personal-communication"/>
+              <text value="personal communication"/>
             </group>
           </if>
           <else>
             <names variable="author" delimiter=", ">
-              <name form="short" and="text" delimiter=", " initialize-with=". "/>
+              <name form="short" and="symbol" delimiter=", " initialize-with=". "/>
               <substitute>
                 <names variable="editor"/>
                 <names variable="translator"/>
@@ -241,7 +979,7 @@
       </if>
       <else>
         <names variable="author" delimiter=", ">
-          <name form="short" and="text" delimiter=", " initialize-with=". "/>
+          <name form="short" and="symbol" delimiter=", " initialize-with=". "/>
           <substitute>
             <names variable="illustrator"/>
             <names variable="composer"/>
@@ -381,22 +1119,22 @@
             <choose>
               <if match="any" variable="DOI">
                 <text variable="title" prefix="‘" suffix="’,"/>
-                <text variable="original-title" prefix=" في [" suffix="]"/>
+                <text variable="original-title" prefix=" en [" suffix="]"/>
                 <text variable="DOI" prefix="(https://doi.org/" suffix="),"/>
               </if>
               <else-if match="any" variable="URL">
                 <text variable="title" prefix="‘" suffix="’,"/>
-                <text variable="original-title" prefix=" في [" suffix="]"/>
+                <text variable="original-title" prefix=" en [" suffix="]"/>
                 <text variable="URL" prefix="(" suffix="),"/>
               </else-if>
               <else-if match="any" variable="ISBN">
                 <text variable="title" prefix="‘" suffix="’,"/>
-                <text variable="original-title" prefix=" في [" suffix="]"/>
+                <text variable="original-title" prefix=" en [" suffix="]"/>
                 <text variable="ISBN" prefix="(https://worldcat.org/search?q=" suffix="),"/>
               </else-if>
               <else>
                 <text variable="title" prefix="‘" suffix="’,"/>
-                <text variable="original-title" prefix=" في ‘" suffix="’,"/>
+                <text variable="original-title" prefix=" en ‘" suffix="’,"/>
               </else>
             </choose>
               </if>
@@ -468,7 +1206,7 @@
       <else-if variable="interviewer" type="interview" match="any">
         <names variable="interviewer">
           <label form="verb-short" suffix=" " text-case="capitalize-first"/>
-          <name and="text" initialize-with=". " delimiter=", "/>
+          <name and="symbol" initialize-with=". " delimiter=", "/>
         </names>
       </else-if>
     </choose>
@@ -799,10 +1537,10 @@
   <macro name="original-published">
     <choose>
       <if type="broadcast">
-        <text value="العمل الأصلي بُثَّ"/>
+        <text value="Original work broadcast"/>
       </if>
       <else>
-        <text value="العمل الأصلي نُشِرَ"/>
+        <text value="Original work published"/>
       </else>
     </choose>
   </macro>
@@ -835,7 +1573,7 @@
               <if variable="page" match="any">
                 <group delimiter=", ">
                   <group delimiter=", ">
-                    <text variable="volume" font-style="normal" prefix="مج. "/>
+                    <text variable="volume" font-style="normal" prefix="vol. "/>
                   </group>
                   <group>
                     <label suffix=" " variable="page" form="short"/>
@@ -846,7 +1584,7 @@
               <else-if variable="page" match="none">
                 <group delimiter=", ">
                   <group delimiter=", ">
-                    <text variable="volume" font-style="normal" prefix="مج. "/>
+                    <text variable="volume" font-style="normal" prefix="vol. "/>
                   </group>
                   <group>
                     <text variable="issue"/>
@@ -875,7 +1613,7 @@
           <else>
             <group delimiter=", ">
               <group delimiter=", ">
-                <text variable="volume" font-style="normal" prefix="مج. "/>
+                <text variable="volume" font-style="normal" prefix="vol. "/>
               </group>
               <group>
                 <label suffix=" " variable="page" form="short"/>
@@ -890,7 +1628,7 @@
           <if variable="volume" match="any">
             <group delimiter=", ">
               <group delimiter=", ">
-                <text variable="volume" font-style="normal" prefix="مج. "/>
+                <text variable="volume" font-style="normal" prefix="vol. "/>
               </group>
               <group>
                 <label suffix=" " variable="page" form="short"/>
@@ -932,8 +1670,8 @@
           </group>
           <group>
             <date delimiter=" " variable="issued">
-              <date-part name="day" suffix=" "/>
-              <date-part name="month"/>
+              <date-part name="month" suffix=" "/>
+              <date-part name="day"/>
             </date>
           </group>
         </group>
@@ -948,13 +1686,13 @@
               <group delimiter=", ">
                 <text variable="container-title" text-case="title" font-style="normal" prefix="*" suffix="*"/>
                 <date delimiter=" " variable="issued">
-                  <date-part name="day" suffix=" "/>
                   <date-part name="month" suffix=" "/>
+                  <date-part name="day" suffix=" "/>
                 </date>
               </group>
-              <date delimiter=" " variable="event-date" prefix=" (آخر تحديث: " suffix=")">
-                <date-part name="day" suffix=" "/>
+              <date delimiter=" " variable="event-date" prefix=" (last updated: " suffix=")">
                 <date-part name="month" suffix=" "/>
+                <date-part name="day" suffix=", "/>
                 <date-part name="year"/>
               </date>
             </group>
@@ -966,8 +1704,8 @@
               </group>
               <group>
                 <date delimiter=" " variable="issued">
-                  <date-part name="day" suffix=" "/>
-                  <date-part name="month"/>
+                  <date-part name="month" suffix=" "/>
+                  <date-part name="day"/>
                 </date>
               </group>
             </group>
@@ -1149,7 +1887,7 @@
             <text macro="locators"/>
             <names variable="container-author">
               <label form="verb-short" suffix=" " text-case="title"/>
-              <name and="text" initialize-with=". " delimiter=", "/>
+              <name and="symbol" initialize-with=". " delimiter=", "/>
             </names>
           </group>
         </group>
@@ -1191,15 +1929,15 @@
       <key macro="author" names-min="8" names-use-first="6"/>
       <key macro="issued-sort"/>
     </sort>
-    <layout prefix="(" suffix=")" delimiter="، ">
-      <group delimiter="، ">
+    <layout prefix="(" suffix=")" delimiter=", ">
+      <group delimiter=", ">
         <text macro="author-short"/>
         <text macro="issued-citation"/>
         <text macro="citation-locator"/>
       </group>
     </layout>
   </citation>
-  <bibliography and="text" delimiter-precedes-et-al="never" delimiter-precedes-last="never" et-al-min="4" et-al-use-first="1" initialize="false" entry-spacing="0" line-spacing="2" hanging-indent="true">
+  <bibliography and="symbol" delimiter-precedes-et-al="never" delimiter-precedes-last="never" et-al-min="4" et-al-use-first="1" initialize="false" entry-spacing="0" line-spacing="2" hanging-indent="true">
     <sort>
       <key macro="author"/>
       <key macro="issued-sort" sort="ascending"/>
